@@ -13,3 +13,6 @@ Pour réaliser notre étude, nous nous sommes appuyés sur le module python `t4g
 Le module possède différentes fonctions pour l'étude des ombres, notamment les fonctions `STHardShadow` et `STTreeHardShadow` pour respectivement calculer l'ombre du bâti et l'ombre des arbres à une heure donnée.
 
 Une fois ces différents calculs faits, en prenant en compte les coefficients, nous serons en mesure d'établir une carte avec des points plus ou moins au soleil au cours de l'année.
+
+## Ouverture
+A terme, cette étude peut mener à l'élaboration d'un indicateur de score d'ombre. Le principe serait d'augmenter le score d'un point à chaque fois qu'il se trouve à l'ombre. Ceci permettrait d'avoir une heatmap déterminant quels endroits sont les plus ensoleillés et lesquels ont moins besoin d'ajout d'espaces verts pour plus d'ombre. L'augmentation du score pourrait de plus être coefficientée selon le moment de l'année (un point gagnerait plus à être à l'ombre le midi en juillet plutôt qu'en plein hiver).
