@@ -1,0 +1,4 @@
+Au cours de notre projet, nous avons consulté diverses ressources. Nous avons donc regroupé ici les résumés que nous avons pu établir à propos de ces ressources, afin de pouvoir faciliter la recherche d'informations.
+
+- [Mémoire de Barbara TOLINO](./Mémoire-de-Barbara-TOLINO) : ce mémoire nous a permis de travailler sur les toits de la ville et leur usage pour verdir l'aire urbaine.
+- [Données économiques du Plan Canopée](./Résumé-des-modèles-économiques-pour-Canopée) : ce résumé d'un document de la ville de Lyon explique les différentes stratégies mises en place par la ville pour le Plan Canopée.
