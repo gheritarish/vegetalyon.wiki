@@ -19,8 +19,8 @@ Une fois ces différents calculs faits, en prenant en compte les coefficients, n
 *Utilisation de `STTreeHardShadow`* : Pour utiliser `STTreeHardShadow`, nous précisons à nouveau plusieurs arguments. Tout d'abord, le `GeoDataFrame` contenant nos arbres, ainsi que l'horaire sous la forme d'un `datetime`. L'argument suivant, `treeHeightFieldname`, nous permet d'indiquer la hauteur de l'arbre, ici un champ appelé `hauteurtot`. Puis, l'argument `treeCrownRadiusFieldname` permet d'indiquer le rayon de l'arbre, ici contenu dans un champ appelé `rayoncour`. Enfin, nous utilisons à nouveau les champs `altitudeOfShadowPlane` et `aggregate=True` pour obtenir une seule forme d'ombre pour tous les arbres. Cette fonction calcule ensuite les ombres des arbres, selon l'hypothèse que les feuillages forment une sphère (houppier sphérique).
 
 ## Mise en place de la méthode
-*Récupération des données nécessaires : Données des bâtiments, des arbres. Les calculs étant volumineux, se restreindre sur une petite zone pour un ordinateur classique.
-*Via QGis, et en utilisant le plugin MMQGis, création d'une grid de points 5x5 (en m). Bien veiller à ce que la grille se retrouve aux mêmes coordonnées que le reste des données.
+* Récupération des données nécessaires : Données des bâtiments, des arbres. Les calculs étant volumineux, se restreindre sur une petite zone pour un ordinateur classique.
+* Via QGis, et en utilisant le plugin MMQGis, création d'une grid de points 5x5 (en m). Bien veiller à ce que la grille se retrouve aux mêmes coordonnées que le reste des données.
 
 ## Ouverture
 A terme, cette étude peut mener à l'élaboration d'un indicateur de score d'ombre. Le principe serait d'augmenter le score d'un point à chaque fois qu'il se trouve à l'ombre. Ceci permettrait d'avoir une heatmap déterminant quels endroits sont les plus ensoleillés et lesquels ont moins besoin d'ajout d'espaces verts pour plus d'ombre. L'augmentation du score pourrait de plus être coefficientée selon le moment de l'année (un point gagnerait plus à être à l'ombre le midi en juillet plutôt qu'en plein hiver).
