@@ -17,6 +17,7 @@ Notre démarche est divisée en deux parties. Tout d'abord, les méthodes de tra
 * [Accueil](./Home)
 * [Méthodes de travail](./Méthodologie)
   * [Données d'ombre](./Données-d'ombre)
+  * [Toits végétalisés](./Toits)
 * [Ressources](./Ressources)
   * [Mémoire de Barbara Tolino](./Mémoire-de-Barbara-TOLINO)
   * [Résumé des modèles économiques pour Canopée](./Résumé-des-modèles-économiques-pour-Canopée)
