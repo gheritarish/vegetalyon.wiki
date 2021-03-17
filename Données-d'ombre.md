@@ -22,5 +22,10 @@ Une fois ces différents calculs faits, en prenant en compte les coefficients, n
 * Récupération des données nécessaires : Données des bâtiments, des arbres. Les calculs étant volumineux, se restreindre sur une petite zone pour un ordinateur classique.
 * Via QGis, et en utilisant le plugin MMQGis, création d'une grid de points 5x5 (en m). Bien veiller à ce que la grille se retrouve aux mêmes coordonnées que le reste des données.
 
+## Limites de cette méthode
+Cette méthode n'est pas parfaite et ne peut pas l'être. En effet, travailler avec des données numériques apporte nécessairement des biais, notamment dans ceux de création des données. Nous utilisons des données provenant de l'[open data de Lyon](https://data.grandlyon.com/accueil), qui peuvent présenter des différences avec la réalité.
+
+De plus, les données et algorithmes que nous utilisons ne prennent pas en compte le relief de l'environnement. Ainsi, une colline peut projeter des zones d'ombres que nous n'avons pas calculées, et qui peuvent amener des différences entre notre modèle et la réalité.
+
 ## Ouverture
 A terme, cette étude peut mener à l'élaboration d'un indicateur de score d'ombre. Le principe serait d'augmenter le score d'un point à chaque fois qu'il se trouve à l'ombre. Ceci permettrait d'avoir une heatmap déterminant quels endroits sont les plus ensoleillés et lesquels ont moins besoin d'ajout d'espaces verts pour plus d'ombre. L'augmentation du score pourrait de plus être coefficientée selon le moment de l'année (un point gagnerait plus à être à l'ombre le midi en juillet plutôt qu'en plein hiver).
