@@ -34,6 +34,7 @@ Une fois ces différents calculs faits, en prenant en compte les coefficients, n
   * en mars, avril, septembre et octobre à midi, *x = 5*
   * en mars, avril, septembre et octobre à 10h et 16h, *x = 3*
   * en janvier, février, novembre et décembre, quelle que soit l'heure, *x = 1*
+* Une fois le calcul terminé, nous exportons le résultat dans un fichier shapefile, pour pouvoir l'ouvrir dans QGIS et classer selon le coefficient d'ombre.
 
 ## Limites de cette méthode
 Cette méthode n'est pas parfaite et ne peut pas l'être. En effet, travailler avec des données numériques apporte nécessairement des biais, notamment dans ceux de création des données. Nous utilisons des données provenant de l'[open data de Lyon](https://data.grandlyon.com/accueil), qui peuvent présenter des différences avec la réalité.
