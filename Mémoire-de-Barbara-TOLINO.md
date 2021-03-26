@@ -91,7 +91,7 @@ Utilisation de T4GS : Tools For QGIS *(équivalent de t4gpd)*
 
 - Surface verte visible (**SVV**): utilisation d'une aire effective moins importantes que la surface du toit (*buffer de -40cm*), utilisation du Sky View Factor (SVF) : on étudie *1 - SVF* pour savoir à quel point le toît vert est visible
 
-- Exposition au soleil (**SUN RATIO**): étude avec un ciel clair et sans nuage (*discute pour Nantes, plus probable pour Lyon*), uniquement le 21ème jour de chaque mois, pour des intervalles d'une heure. On utilise alors la fonction SunshineDurationOnTopOfRoof de T4QS 
+- Exposition au soleil (**SUN RATIO**): étude avec un ciel clair et sans nuage, uniquement le 21ème jour de chaque mois, pour des intervalles d'une heure. On utilise alors la fonction SunshineDurationOnTopOfRoof de T4QS 
 
 ### Analyse Multi-critères 
 
