@@ -3,7 +3,7 @@
 * [Méthodes de travail](./Méthodologie)
   * [Données d'ombre](./Données-d'ombre)
   * [Toits végétalisés](./Toits)
-  * [Vision arborée] (./Biophi)
+  * [Vision arborée] (./biophi)
 * [Ressources](./Ressources)
   * [Mémoire de Barbara Tolino](./Mémoire-de-Barbara-TOLINO)
   * [Résumé des modèles économiques pour Canopée](./Résumé-des-modèles-économiques-pour-Canopée)
