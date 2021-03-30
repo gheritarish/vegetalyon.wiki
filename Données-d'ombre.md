@@ -8,7 +8,7 @@ Nous avons donc réalisé notre étude sur les critères suivants :
 - la température, en ajoutant des coefficients aux différentes dates de l'année, selon l'importance pour des passants de chercher de l'ombre ou non. En effet, il apparaît moins utile de chercher de l'ombre l'hiver lorsque les températures avoisinent le 0°C que l'été.
 
 ## Étude en python
-Pour réaliser notre étude, nous nous sommes appuyés sur le module python `t4gpd` développé par Thomas Leduc, un module dont l'objectif est de faciliter l'analyse spatiale en python, en complément de `GeoPandas`.
+Pour réaliser notre étude, nous nous sommes appuyés sur le module python [`t4gpd`](https://sourcesup.renater.fr/projects/t4gs/) développé par Thomas Leduc, un module dont l'objectif est de faciliter l'analyse spatiale en python, en complément de `GeoPandas`.
 
 Le module possède différentes fonctions pour l'étude des ombres, notamment les fonctions `STHardShadow` et `STTreeHardShadow` pour respectivement calculer l'ombre du bâti et l'ombre des arbres à une heure donnée.
 
