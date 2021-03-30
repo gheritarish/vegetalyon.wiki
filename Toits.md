@@ -28,5 +28,10 @@ Ensuite, nous réutilisons la formule d'efficacité thermique ainsi que la valeu
 
 ## Réduction de l'îlot de chaleur
 
+## Limites de la méthode 
 
+Une des pistes d'amélioration de cette méthode est l'ajustement des coefficients permettant d'obtenir l'indicateur total. Notre objectif de base était plus de créer une carte pour chaque indicateur qui se compléteraient pour l'aide à la décision, pas forcément un indicateur global. Cependant, afin de pouvoir incorporer ce travail avec celui des autres et présenter toutes les données sur la même carte, il fallait pouvoir créer cet indicateur global.
 
+Pour ce qui est du code, la structure de certaines fonctions me forçait à créer de nouveaux dataframes, ce qui peut poser un problème de confusion à la lecture du script. 
+
+Par ailleurs, le code est relativement long à tourner (aux alentours de 45min pour la zone complète). Il faut donc prendre cela en compte lors de son utilisation.  
