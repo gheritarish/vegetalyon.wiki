@@ -60,7 +60,7 @@ C'est pourquoi on attribue les valeurs suivantes aux coefficients :
 - C = 0,15
 
 
-## Limites de la méthode 
+## Discussion à propos de la méthode 
 
 Une des pistes d'amélioration de cette méthode est l'ajustement des coefficients permettant d'obtenir l'indicateur total. Notre objectif de base était plus de créer une carte pour chaque indicateur qui se compléteraient pour l'aide à la décision, pas forcément un indicateur global. Cependant, afin de pouvoir incorporer ce travail avec celui des autres et présenter toutes les données sur la même carte, il fallait pouvoir créer cet indicateur global. Ainsi ces coefficients ont été choisis de manière empirique, il serait donc possible de définir une méthode afin d'en améliorer le choix. 
 
