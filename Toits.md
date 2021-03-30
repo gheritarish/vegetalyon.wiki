@@ -32,6 +32,8 @@ Ensuite, nous réutilisons la formule d'efficacité thermique ainsi que la valeu
 
 Une des pistes d'amélioration de cette méthode est l'ajustement des coefficients permettant d'obtenir l'indicateur total. Notre objectif de base était plus de créer une carte pour chaque indicateur qui se compléteraient pour l'aide à la décision, pas forcément un indicateur global. Cependant, afin de pouvoir incorporer ce travail avec celui des autres et présenter toutes les données sur la même carte, il fallait pouvoir créer cet indicateur global.
 
+De plus, les données de l'opendata de Lyon sur les toits plats ne sont peut-être pas forcément représentatives de la réalité actuelle puisqu'elles datent de 2015. Par exemple, un des toits près de la gare est contenu dans ces données alors qu'il semble avoir été détruit depuis (cf Google Street View, où l'on peut voir les travaux de démolition). Ainsi, certaines surfaces considérés comme toits plats ne sont pas forcément contenus dans la donnée des bâtiments utilisée dans le reste du projet. 
+
 Pour ce qui est du code, la structure de certaines fonctions me forçait à créer de nouveaux dataframes, ce qui peut poser un problème de confusion à la lecture du script. 
 
 Par ailleurs, le code est relativement long à tourner (aux alentours de 45min pour la zone complète). Il faut donc prendre cela en compte lors de son utilisation.  
