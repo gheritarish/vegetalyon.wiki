@@ -32,9 +32,37 @@ Ensuite, nous réutilisons la formule d'efficacité thermique ainsi que la valeu
 
 ### Réduction de l'îlot de chaleur
 
+Comme on l'apprend dans le mémoire de Barbara Tolino, la réduction de l'îlot de chaleur est fortement liée à la densité de toits végétalisés entourant le toît que l'on étudie. Pour cela, on cherche donc à déterminer la surface de toits végétalisés contenue dans un certain rayon autour du toit étudié comparée à la surface de toits totale, ici on choisit un rayon de 200m. Puisque nous sommes dans une démarche d'évaluation d'une possibilité de végétalisation, on considère que tous les toits plats alentours sont végétalisés, afin de quantifier l'impact maximal que le toit pourrait avoir dans de bonnes conditions. 
+
+On calcule alors le **GRCF** ou *Green Roof Coverage Fraction* pour chaque toît plat. Il s'agit là du rapport entre la surface des toits plats contenus dans un rayon de 200m autour de ce toit de référence et la surface totale des toits contenus dans ce même rayon. 
+
+### Surface Verte Visible 
+
+### Ensoleillement
+
+### Indicateur final
+On commence par normaliser tous les indicateurs pour que leurs valeurs soient comprises entre 0 et 1. Contrairement à Barbara Tolino, nous avons choisi de normaliser les valeurs des indicateurs par rapport du maximum de l'indicateur sur la zone. Cela ne permet pas d'avoir une mesure objective de la capacité du toit végétalisé à réduire l'îlot de chaleur par exemple mais cela nous apporte une bonne base pour comparer les toits entre eux, comme c'est l'objectif. 
+
+On crée un indicateur global de végétalisation noté **IGVG** basé sur les quatre précédents indicateurs qui permet de comparer la potentialité de végétalisation des toits plats. Cet indicateur n'est qu'une proposition, proposition qui diffère d'ailleurs de la méthode utilisée par Barbara Tolino. En effet, la pondération des précédents indicateurs est ici adaptée au plan Canopée et à ses objectifs. On a donc l'expression ci-dessous (où A, B et C sont des coefficients qui seront explicités plus tard) : 
+
+_IGVG = SUNRATIO_n(A\*SVV_n + B\*RICU_n + C*ET_n)_  
+
+On comprend facilement que l'ensoleillement est le critère le plus contraignant pour la végétalisation d'un toit. En effet, les professionnels du métier considèrent qu'en dessous d'une heure de soleil direct par jour (et donc d'un SUNRATIO_n inférieur à 0,1) on ne peut absolument pas végétaliser un toit de manière viable. Entre 1h et 3h de soleil par jour, on considère que le végétalisation est faisable mais absolument pas idéale. 
+
+C'est pourquoi nous avons décidé d'indiquer comme "non-végétalisable" dans notre les toits dont le SUNRATIO_n est inférieur à 0,1. On a donc IGVG = 0 dans ce cas. On considère aussi SUNRATIO_n comme étant un facteur prépondérant dans le calcul de l'IGVG, c'est pourquoi il est en facteur des autres indicateurs. 
+
+Dans le cadre du plan Canopée, on accorde tout d'abord une importance plus grande à la réduction de l'îlot de chaleur urbain, ensuite à la surface verte visible (qui contribue au confort des habitants puisque psychologiquement le vert est considéré comme "agréable" à regarder) et enfin une importance moins grande à l'efficacité thermique du bâtiment puisque le plan a plutôt pour cadre l'espace public. 
+
+C'est pourquoi on attribue les valeurs suivantes aux coefficients : 
+
+- A = 0,35
+- B = 0,50 
+- C = 0,15
+
+
 ## Limites de la méthode 
 
-Une des pistes d'amélioration de cette méthode est l'ajustement des coefficients permettant d'obtenir l'indicateur total. Notre objectif de base était plus de créer une carte pour chaque indicateur qui se compléteraient pour l'aide à la décision, pas forcément un indicateur global. Cependant, afin de pouvoir incorporer ce travail avec celui des autres et présenter toutes les données sur la même carte, il fallait pouvoir créer cet indicateur global.
+Une des pistes d'amélioration de cette méthode est l'ajustement des coefficients permettant d'obtenir l'indicateur total. Notre objectif de base était plus de créer une carte pour chaque indicateur qui se compléteraient pour l'aide à la décision, pas forcément un indicateur global. Cependant, afin de pouvoir incorporer ce travail avec celui des autres et présenter toutes les données sur la même carte, il fallait pouvoir créer cet indicateur global. Ainsi ces coefficients ont été choisis de manière empirique, il serait donc possible de définir une méthode afin d'en améliorer le choix. 
 
 De plus, les données de l'opendata de Lyon sur les toits plats ne sont peut-être pas forcément représentatives de la réalité actuelle puisqu'elles datent de 2015. Par exemple, un des toits près de la gare est contenu dans ces données alors qu'il semble avoir été détruit depuis (cf Google Street View, où l'on peut voir les travaux de démolition). Ainsi, certaines surfaces considérés comme toits plats ne sont pas forcément contenus dans la donnée des bâtiments utilisée dans le reste du projet. 
 
