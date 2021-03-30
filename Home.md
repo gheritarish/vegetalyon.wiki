@@ -49,6 +49,9 @@ Le résultat que nous cherchons à obtenir devra permettre à des experts de dé
 
 Si vous voulez nous contacter voici nos mails : 
 Travail sur les toits végétalisés : lenaelle.le-roy@eleves.ec-nantes.fr
+
 Travail sur la proximité des arbres : baptiste.larrouy@eleves.ec-nantes.fr
+
 Travail sur les isovist de végétation : theotime.kuhn@eleves.ec-nantes.fr
+
 Travail sur les ombres : tangi.renaud@eleves.ec-nantes.fr et baptiste.marlet@eleves.ec-nantes.fr
