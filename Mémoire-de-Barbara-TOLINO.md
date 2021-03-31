@@ -63,7 +63,7 @@ Autres solutions pour amener de la "verdure" en ville : serres de culture ( par 
 ## Chapitre 3 : Méthodologie et données pour l’évaluation du potentiel de réaménagement des toits végétalisés
 
 Choix de la zone d'étude : zone réduite car pas de logiciel libre pour la reconnaissance des toits plats et donc besoin de le faire à la main (via Google Earth). 
-Identification de la pente et de la programmation du toit aussi faite à la main (est-ce que le toit est déjà végétalisé ou pas ? est-ce qu'il est occupé ?)
+Identification de la pente et de la programmation du toit aussi faite à la main (est-ce que le toit est déjà végétalisé ou pas ? est-ce qu'il est occupé ?)
 Toits plats situés en majorité en périphérie et pas dans le centre-ville historique. 
 
 *explication des avantages des toits végétalisés* 
