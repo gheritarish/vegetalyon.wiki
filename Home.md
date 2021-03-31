@@ -43,6 +43,8 @@ Nous expliquerons dans une première partie ces indicateurs, la méthode que nou
   * [Données d'ombre](./Données-d'ombre)
   * [Toits végétalisés](./Toits)
   * [Vision arborée](./biophi)
+* [Résultats](./Résultats)
+  * [Résultats d'ombre](./Résultats-ombre)
 * [Ressources](./Ressources)
   * [Mémoire de Barbara Tolino](./Mémoire-de-Barbara-TOLINO)
   * [Résumé des modèles économiques pour Canopée](./Résumé-des-modèles-économiques-pour-Canopée)
