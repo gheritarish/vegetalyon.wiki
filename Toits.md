@@ -1,5 +1,10 @@
 ## Introduction
-Afin de pouvoir prendre en compte différents types de végétalisation de la ville possibles, nous avons travaillé sur la possibilité d'installer des toits végétalisés dans la zone étudiée. Pour cela, nous nous sommes appuyés sur le travail de mémoire de Barbara Tolino dont un résumé se trouve plus loin dans ce wiki. Ainsi, notre objectif était d'implanter ce même calculs de 4 indicateurs mais totalement avec des GeoDataFrame en Python, sans utiliser QGIS. Ces indicateurs ont pour but l'aide à la décision, il ne s'agit pas de déterminer quel toit peut être végétalisé dans l'absolu mais plutôt de comparer les toîts sur la zone étudiée afin de déterminer quels sont les toîts à végétaliser en priorité. 
+Afin de pouvoir prendre en compte différents types de végétalisation de la ville possibles, nous avons travaillé sur la possibilité d'installer des toits végétalisés dans la zone étudiée. Pour cela, nous nous sommes appuyés sur le travail de mémoire de Barbara Tolino dont un résumé se trouve plus loin dans ce wiki. Ainsi, notre objectif était d'implanter ce même calculs de 4 indicateurs mais totalement avec des GeoDataFrame en Python, sans utiliser QGIS. Ces indicateurs ont pour but l'aide à la décision, il ne s'agit pas de déterminer quel toit peut être végétalisé dans l'absolu mais plutôt de comparer les toîts sur la zone étudiée afin de déterminer quels sont les toîts à végétaliser en priorité. Chronologiquement, ce travail s'est déroulé en 3 phases : 
+
+1. Recherches sur le sujet des toits végétalisés 
+2. Etude du mémoire de Barbara Tolino (vous trouverez un résumé de nos notes sur ce mémoire dans la partie **Ressources** de ce wiki)
+3. Implémentation de ses 4 indicateurs en Python
+4. Création d'un indicateur global permettant de regrouper les 4 indicateurs précédents
 
 Pour réaliser cette implémentation, nous nous sommes appuyés sur le module `t4gpd` développé par Thomas Leduc, un module dont l'objectif est de faciliter l'analyse spatiale en python, en complément de `GeoPandas`. Nous avons aussi utilisé les modules `Geopy` et `pysolar`. Le premier est utilisé afin de calculer des distances entre deux points situés à la surface de la terre et le deuxième afin de simuler les rayons du soleil qui atteignent un certain point sur Terre. 
 
@@ -42,7 +47,23 @@ On calcule alors le **GRCF** ou *Green Roof Coverage Fraction* pour chaque toît
 
 ### Surface Verte Visible 
 
+L'indice de surface verte visible permet de savoir à quel point le toit - si il était végétalisé et donc vert - serait visible depuis d'autres bâtiments ou depuis l'espace public, ce qui permet de rendre la ville plus agréable par des facteurs psychologiques. 
+
+Pour cela, nous utilisons la fonction `SkyViewFactorOnTopOfRoof` implantée par Thomas Leduc dans le module `t4gpd`. Cette fonction permet, comme son nom l'indique de calculer un facteur de vue du ciel (**SVF**) depuis un toît. Plus exactement, il s'agit du rapport entre la surface de ciel visible (non obstruée par des bâtiments ou autre) depuis le toit et une demi sphere centrée sur ce toit. Ce qui nous intéresse est donc l'opposé de ce que le toît "voit", à savoir la surface de bâtiments qui "voit" le toit. On utilise donc comme indicateur de surface verte visible **SVV** : 
+
+_SVV = 1 - SVF_
+
+Ici on utilise comme paramètres de la fonction `SkyViewFactorOnTopOfRoof` un nombre de rayons égal à 16 et une longueur maximale de rayons de 100m. Cela indique juste que pour calculer cette surface non obstruée on vérifie (de manière simplifiée) sur 16 rayons qui partent du toit combien ne rencontrent pas d'obstacles au bout de 100m. Ce nombre pourrait être augmenté, nous l'avons juste placé à 16 pour des raisons de rapidité de calcul. On utilise ensuite la fonction `STGeoProcess` qui permet juste d'appliquer le process précédent à notre dataframe pour créer un autre dataframe. 
+
+On réalise immédiatement une reprojection de ce nouveau dataframe en WGS 84 car nous avons rencontré de gros problèmes dans notre visualisation si nous ne respections pas cette étape dès la création du dataframe. 
+
 ### Ensoleillement
+
+L'exposition au soleil du toît est un facteur primordial à prendre en compte pour végétaliser un toit. En effet, sans ensoleillement correct, les plantes sont incapables de pousser et ne peuvent apporter aucun des avantages modélisés par les indicateurs précédents. C'est pourquoi nous avons repris l'indicateur proposé par Barbara Tolino. 
+
+On commence par créer une liste de tous les instants auxquels on veut étudier l'ensoleillement de nos toits. On choisit une journée par mois pendant l'année, le 21 afin de pouvoir évaluer l'ensoleillement à son maximum et à son minimum. On choisit aussi de ne prendre en compte que certaines heures de la journée à savoir de 9h à 18h, à chaque fois l'instant sera considéré à l'heure pile. Ce sont des approximations qui pourraient être évidemment discutées mais nous avons pensé que l'ensoleillement une fois par heure de 9h à 18h considérait un bon échantillon pour déterminer si le toît était souvent exposé au soleil ou non, prendre des mesures plus tôt le matin et plus tard le soir n'étant que peu pertinent puisque ce ne sont pas là les heures les plus ensoleillées de toute manière. 
+
+On utilise donc ensuite la fonction `SunshineDurationOnTopOfRoof`, elle aussi implémentée par Thomas Leduc dans `t4gpd`. Elle permet de déterminer si le toit est exposé au soleil durant les instants considérés ou non. Elle ajoute deux colonnes dans le dataframe : `sun hits` qui est le nombre d'instants où le toit est au soleil et `sun ratio` reprend ce chiffre divisé par le nombre total d'instants à savoir ici 120. 
 
 ### Indicateur final
 On commence par normaliser tous les indicateurs pour que leurs valeurs soient comprises entre 0 et 1. Contrairement à Barbara Tolino, nous avons choisi de normaliser les valeurs des indicateurs par rapport du maximum de l'indicateur sur la zone. Cela ne permet pas d'avoir une mesure objective de la capacité du toit végétalisé à réduire l'îlot de chaleur par exemple mais cela nous apporte une bonne base pour comparer les toits entre eux, comme c'est l'objectif. 
