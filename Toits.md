@@ -33,7 +33,7 @@ Un premier indicateur qui permet de quantifier l'interet d'un toit végétalisé
 Cette efficacité thermique est liée au **RER** (Roof to Envelope Ratio) du bâtiment à savoir le rapport entre la surface du toit et la surface de son enveloppe (somme des surfaces de son toit et de ses façades laterales). 
 On calcule donc ce **RER** en approximant que la surface des façades laterales est égale au périmètre multiplié par la hauteur totale du bâtiment. Cette aproximation ne permet pas de prendre compte des asymétries du bâtiment mais comme nous travaillons uniquement sur des toits plats nous pouvons supposer de manière raisonnable que ces bâtiments sont pour la majorité parallépidiques ou s'en rapprochent. 
 
-Ensuite, nous réutilisons la formule d'efficacité thermique ainsi que la valeur des coefficients de cette équation présentée par Barbara Tolino dans son mémoire, elle-même s'appuyant sur les travaux de *Martens et al. (2008)*. 
+Ensuite, nous réutilisons la formule d'efficacité thermique ainsi que la valeur des coefficients de cette équation présentée par Barbara Tolino dans son mémoire, elle-même s'appuyant sur les travaux de *Martens et al. (2008)*. Nous pouvons voir ci-dessous une modélisation effectuée par Thomas Leduc du lien entre le **RER**, la hauteur **H** du bâtiment et l'efficacité thermique **ET**. Cela explique la présence du **RER** et de la hauteur dans l'expression que nous utilisons dans le code. 
 
 [[images/ET_RER_H.png]]
 
@@ -57,8 +57,10 @@ L'indice de surface verte visible permet de savoir à quel point le toit - si il
 
 Pour cela, nous utilisons la fonction `SkyViewFactorOnTopOfRoof` implantée par Thomas Leduc dans le module `t4gpd`. Cette fonction permet, comme son nom l'indique de calculer un facteur de vue du ciel (**SVF**) depuis un toît. Plus exactement, il s'agit du rapport entre la surface de ciel visible (non obstruée par des bâtiments ou autre) depuis le toit et une demi sphere centrée sur ce toit. 
 
+
 [[images/svf.jpg]]
 
+_Image d'illustration du SVF pour plusieurs dispositions différentes_
 
 Ce qui nous intéresse est donc l'opposé de ce que le toît "voit", à savoir la surface de bâtiments qui "voit" le toit. On utilise donc comme indicateur de surface verte visible **SVV** : 
 
