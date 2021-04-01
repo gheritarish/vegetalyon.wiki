@@ -113,4 +113,4 @@ De plus, les données de l'opendata de Lyon sur les toits plats ne sont peut-êt
 
 Pour ce qui est du code, la structure de certaines fonctions me forçait à créer de nouveaux dataframes, ce qui peut poser un problème de confusion à la lecture du script. 
 
-Par ailleurs, le code est relativement long à tourner (aux alentours de 45min pour la zone complète). Il faut donc prendre cela en compte lors de son utilisation.  
+Par ailleurs, le code est relativement long à tourner (plusieurs heures pour la zone complète). Il faut donc prendre cela en compte lors de son utilisation.  
