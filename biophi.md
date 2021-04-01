@@ -22,7 +22,8 @@ Le fonctionnement de cet indicateur est le suivant
 * Définir nos points capteurs le long des axes de voirie
 * Calculer les aires d'isovist à 50 metres pour chaque capteur
 * Associer à chaque capteur le nombre d'arbres recensé dans la zone
-* En déduire un indicateur basé sur la médiane: k = Nombre d'arbres / (Médiane * 2)
+* En déduire un indicateur basé sur la médiane: k = Nombre d'arbres / (m * 2)
+     m est un facteur, basé originellement sur la médiane du nombre d'arbres visibles sur 
 * Afficher la carte de l'aire considérée avec des points de couleur pertinents
 * Une fois le calcul terminé, nous exportons le résultat dans un fichier shapefile, pour pouvoir l'ouvrir dans QGIS
 
@@ -34,11 +35,18 @@ En complément des bibliothèques classiques telles que Geopandas, Shapely, Math
 Cette fonction permet de créer des capteur, ou point d'intérêt, le long d'une géométrie, ici la couche voirie. 
 
 *Utilisation de `STIsovistField2D`* : 
-ette fonction permet d'extraire autour d'un point, une aire correspondant à tous les points dans un certain rayon qui ne sont pas occultés par
+Cette fonction permet d'extraire autour d'un point, une aire correspondant à tous les points dans un certain rayon qui ne sont pas occultés par
 
-## Mise en place de la méthode
-* Récupération des données nécessaires : Données des bâtiments, des arbres. Les calculs étant volumineux, se restreindre sur une petite zone pour un ordinateur classique.
+## Méthode de comptage et indicateur TVF:
 
-* Une fois le calcul terminé, nous exportons le résultat dans un fichier shapefile, pour pouvoir l'ouvrir dans QGIS et classer selon le coefficient d'ombre.
+La méthode de comptage du nombre d'arbre avec une liste est identique en principe à celle développée dans le tree proximity factor, avec juste l'ajout de ce facteur m, modifiable, pour un plus grand visibilité.
 
 ## Limites de cette méthode
+
+Dans le processus d'appréciations des distances, la visions à 50 metres, ainsi que le facteur median du nombre d'arbres à la valeur de 4 sont des choix arbitraires qui pourrait gagner à être discuté et optimisés.
+
+De plus, le comptage des arbres dans les polygones d'isovists ne tiennent pas en compte de la distance entre le capteur et l'arbre. Ainsi, une importance plus ou moins croissante de l'arbres par rapport à la distance du capteur avec celui-ci pourrait être pertinent avec un modèle mathématique adapté.
+
+Dans le calcul de cette méthode je me suis arrêté au capteurs le long des voiries, afin de pouvoir avoir un temps de calcul abordable tout en ayant des résultats pertinents, une carte de tout l'espace serait possible, se rapprochant alors du "Tree Proximity Factor" développé par Baptiste Larrouy.
+
+De plus, j'ai au début exploré la piste de la skeletisation de l'espace grâce à la formule prévue à cet effet dans T4gpd, mais là encore la mise en place était bien plus lente pour des résultats d'une pertinence identique. 
