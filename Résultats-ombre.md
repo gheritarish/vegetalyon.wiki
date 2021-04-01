@@ -8,7 +8,11 @@ Cette carte a été créée sur un vide, dans l'objectif de faire ressortir nos 
 
 Enfin, pour l'affichage de notre grille, nous avons réalisé un petit traitement. En effet, ces points sont d'un rouge plus foncé s'ils sont davantage au soleil au cours de l'année, avec une gradation vers le rouge foncé plus le coefficient est haut. La méthode utilisée pour ce classement a été celle des intervalles égaux. Ici, cette méthode ne présente pas de grande différence avec celle des quantiles (même nombre de points dans chaque intervalle), les résultats étant principalement différents pour les faibles coefficients d'ensoleillement.
 
-## Comment utiliser cette carte ?
+Ci-après nous avons présenté la même carte en rajoutant un fond de carte OSM. En réduisant un peu l'opacité de la grille, cela permet de mieux se rendre compte des espaces en question notamment ceux que la grille ne couvre pas.
+
+[[images/Fond-carte-ombres.png]]
+
+## Comment utiliser ces cartes ?
 Une fois que nous avons utilisé une telle carte, la question que nous pouvons nous poser est l'usage que nous pouvons en faire. En effet, une telle carte n'est pas forcément très parlante.
 
 Toutefois, comme expliqué dans notre [méthode](./Données-d'ombre), nous avons limité la grille aux points hors des chaussées des routes et hors des parcs qui sont déjà arborés. Ainsi, les points restants ne sont que des points où il est possible de planter des arbres sans trop déranger.
