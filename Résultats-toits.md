@@ -16,7 +16,9 @@ Cette dernière carte est la visualisation de notre indicateur global de végét
 
 <img src="https://github.com/gheritarish/vegetalyon/wiki/images/quantiles.png" width="500">
 
-Nous pourrions reprocher à ces carte qu'elles n'affichent pas de manière plus claire les toits qui ont été déterminés "non végétalisables" car pas assez exposés au soleil. Actuellement, ces toits sont représentés en noir. Pour cela, nous pourrions afficher la même donnée avec l'aide de QGIS qui nous permet de créer une classe de couleur spéciale pour les toits dont l'**IGVG** vaut zéro d'une autre couleur. On a fait ici l'essai avec une petite zone et des toits non végétalisables en rouge : 
+Nous pourrions reprocher à ces carte qu'elles n'affichent pas de manière plus claire les toits qui ont été déterminés "non végétalisables" car pas assez exposés au soleil. Actuellement, ces toits sont représentés en noir. Pour cela, nous pourrions afficher la même donnée avec l'aide de QGIS qui nous permet de créer une classe de couleur spéciale pour les toits dont l'**IGVG** vaut zéro d'une autre couleur. On a fait ici l'essai avec une petite zone, une méthode de visualisation par quantiles et des toits non végétalisables en rouge : 
+
+<img src="https://github.com/gheritarish/vegetalyon/wiki/images/qgisrouge.png" width="500">
 
 ## Comment utiliser ces cartes ?
 
