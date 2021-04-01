@@ -41,9 +41,15 @@ Nous avons alors créé **ET**, notre coefficient d'efficacité thermique. Plus 
 
 ### Réduction de l'îlot de chaleur
 
-Comme on l'apprend dans le mémoire de Barbara Tolino, la réduction de l'îlot de chaleur est fortement liée à la densité de toits végétalisés entourant le toît que l'on étudie. Pour cela, on cherche donc à déterminer la surface de toits végétalisés contenue dans un certain rayon autour du toit étudié comparée à la surface de toits totale, ici on choisit un rayon de 200m. Puisque nous sommes dans une démarche d'évaluation d'une possibilité de végétalisation, on considère que tous les toits plats alentours sont végétalisés, afin de quantifier l'impact maximal que le toit pourrait avoir dans de bonnes conditions. 
+Comme on l'apprend dans le mémoire de Barbara Tolino, la réduction de l'îlot de chaleur (réduction de la température de l'air, en °C) est fortement liée à la densité de toits végétalisés entourant le toît que l'on étudie. Pour cela, on cherche donc à déterminer la surface de toits végétalisés contenue dans un certain rayon autour du toit étudié comparée à la surface de toits totale, ici on choisit un rayon de 200m. Puisque nous sommes dans une démarche d'évaluation d'une possibilité de végétalisation, on considère que tous les toits plats alentours sont végétalisés, afin de quantifier l'impact maximal que le toit pourrait avoir dans de bonnes conditions. 
 
 On calcule alors le **GRCF** ou *Green Roof Coverage Fraction* pour chaque toît plat. Il s'agit là du rapport entre la surface des toits plats contenus dans un rayon de 200m autour de ce toit de référence et la surface totale des toits contenus dans ce même rayon. 
+
+Ainsi, on crée deux listes (une pour les toits plats et une autre pour tous les toits) en créant une variable S pour chaque toit à laquelle on ajoute les surfaces des toits dont le centroide est contenu dans le rayon de 200m. On calcule ces surfaces avec une double boucle `for` ce qui justifie des calculs assez longs pour cette étape et on supprime les géométries vides afin d'éviter des erreurs dans la suite. Ces deux listes deviennent ensuite deux colonnes du GeoDataFrame afin de pouvoir calculer le GRCF donc le rapport (pour chaque toit) entre les deux surfaces. 
+
+Ensuite, comme l'explique Barbara Tolino, pour un GRCF de 0.9, la diminution de l'îlot de chaleur est de 0,5°C. On a donc : 
+
+_RICU=0.5*GRCF/0.9_
 
 ### Surface Verte Visible 
 
@@ -63,7 +69,7 @@ L'exposition au soleil du toît est un facteur primordial à prendre en compte p
 
 On commence par créer une liste de tous les instants auxquels on veut étudier l'ensoleillement de nos toits. On choisit une journée par mois pendant l'année, le 21 afin de pouvoir évaluer l'ensoleillement à son maximum et à son minimum. On choisit aussi de ne prendre en compte que certaines heures de la journée à savoir de 9h à 18h, à chaque fois l'instant sera considéré à l'heure pile. Ce sont des approximations qui pourraient être évidemment discutées mais nous avons pensé que l'ensoleillement une fois par heure de 9h à 18h considérait un bon échantillon pour déterminer si le toît était souvent exposé au soleil ou non, prendre des mesures plus tôt le matin et plus tard le soir n'étant que peu pertinent puisque ce ne sont pas là les heures les plus ensoleillées de toute manière. 
 
-On utilise donc ensuite la fonction `SunshineDurationOnTopOfRoof`, elle aussi implémentée par Thomas Leduc dans `t4gpd`. Elle permet de déterminer si le toit est exposé au soleil durant les instants considérés ou non. Elle ajoute deux colonnes dans le dataframe : `sun hits` qui est le nombre d'instants où le toit est au soleil et `sun ratio` reprend ce chiffre divisé par le nombre total d'instants à savoir ici 120. 
+On utilise donc ensuite la fonction `SunshineDurationOnTopOfRoof`, elle aussi implémentée par Thomas Leduc dans `t4gpd`. Elle permet de déterminer si le toit est exposé au soleil durant les instants considérés ou non. On utilise ensuite de nouveau la fonction `STGeoProcess`. Elle ajoute deux colonnes dans le dataframe : `sun hits` qui est le nombre d'instants où le toit est au soleil et `sun ratio` reprend ce chiffre divisé par le nombre total d'instants à savoir ici 120. Notre indicateur d'ensoleillement est donc ce **SUN_RATIO**. 
 
 ### Indicateur final
 On commence par normaliser tous les indicateurs pour que leurs valeurs soient comprises entre 0 et 1. Contrairement à Barbara Tolino, nous avons choisi de normaliser les valeurs des indicateurs par rapport du maximum de l'indicateur sur la zone. Cela ne permet pas d'avoir une mesure objective de la capacité du toit végétalisé à réduire l'îlot de chaleur par exemple mais cela nous apporte une bonne base pour comparer les toits entre eux, comme c'est l'objectif. 
