@@ -35,12 +35,16 @@ Concernant les toits plats, les critères à prendre en compte peuvent être dif
 ### Volonté de résultat
 Le résultat que nous cherchons à obtenir devra permettre à des experts de définir les zones les plus adaptées pour planter de nouveaux arbres selon le type d'arbre à partir d'une visualisation QGIS de différents indicateurs : La vision de surface arborée, l'ombre d'un espace au cours de l'année, la possibilité de végétaliser un toit, et la proximité à un arbre. Ces indicateurs auront été obtenus après traitement via un code `Python`.
 
+Nous expliquerons dans une première partie ces indicateurs, la méthode que nous avons utilisée pour les mettre en place et leur implémentation en `Python`. Dans une seconde partie, nous reviendrons sur nos résultats et les conclusions que nous pouvons en tirer.
+
 ### Sommaire de ce wiki
 * [Accueil](./Home)
 * [Méthodes de travail](./Méthodologie)
   * [Données d'ombre](./Données-d'ombre)
   * [Toits végétalisés](./Toits)
   * [Vision arborée](./biophi)
+* [Résultats](./Résultats)
+  * [Résultats d'ombre](./Résultats-ombre)
 * [Ressources](./Ressources)
   * [Mémoire de Barbara Tolino](./Mémoire-de-Barbara-TOLINO)
   * [Résumé des modèles économiques pour Canopée](./Résumé-des-modèles-économiques-pour-Canopée)

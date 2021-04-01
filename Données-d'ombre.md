@@ -1,16 +1,18 @@
 ## Introduction
 Parmi les différents indicateurs à produire, nous nous sommes mis d'accord sur l'ombre que de nouveaux arbres pourraient apporter.
 L'un de nos objectifs a été de déterminer les niveaux d'ombre dans la ville, afin de pouvoir établir quels endroits sont les plus pertinents pour planter des arbres et ainsi réduire l'ensoleillement des piétons en plein été. Notre étude se base sur les données des bâtiments et des arbres qui sont déjà disposés dans Lyon. Le raisonnement se déroule comme suit : 
-* Créer une grille de l'espace
-* Pour une date et une heure donnée, calculer l'empreinte de l'ombre sur la zone.
-* Pour chaque point et pour chaque date choisie, faire : 
-> * si le point est compris dans l'empreinte d'ombre : 
-> > * Ajouter un score à ce point arbitrairement coefficienté selon la date et l'heure en question
+```
+Créer une grille de l'espace
+Pour une date et une heure donnée, calculer l'empreinte de l'ombre sur la zone.
+Pour chaque point et pour chaque date choisie, faire : 
+> Si le point est compris hors de l'empreinte d'ombre : 
+> > Ajouter un score à ce point arbitrairement coefficienté selon la date et l'heure en question
+```
 
 ## Critères choisis
 Nous avons donc réalisé notre étude sur les critères suivants :
 - Période de l'année, calculs pour les équinoxes, les solstices, et à intervalles réguliers entre ces dates ;
-- Heure de la journée, calculs à 10h, 13h et 15h, permettant de visualiser l'ombre présente lorsque le soleil se trouve à l'est, au zénith puis à l'ouest ;
+- Heure de la journée, calculs à 10h, 13h et 16h, permettant de visualiser l'ombre présente lorsque le soleil se trouve à l'est, au zénith puis à l'ouest ;
 - Température, en ajoutant des coefficients arbitraires aux différentes dates de l'année, selon l'importance et la volonté d'avoir du soleil. En effet, qu'on soit en hiver ou en été, à 10h ou à 13h, l'impact du soleil est complètement différent. Ces coefficients sont expliqués dans la partie _Mise en place de la méthode_ .
 
 ## Étude en python

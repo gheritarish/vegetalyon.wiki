@@ -3,6 +3,8 @@
   * [Données d'ombre](./Données-d'ombre)
   * [Toits végétalisés](./Toits)
   * [Vision arborée](./biophi)
+* [Résultats](./Résultats)
+  * [Résultats sur les ombres](./Résultats-ombre)
 * [Ressources](./Ressources)
   * [Mémoire de Barbara Tolino](./Mémoire-de-Barbara-TOLINO)
   * [Résumé des modèles économiques pour Canopée](./Résumé-des-modèles-économiques-pour-Canopée)
