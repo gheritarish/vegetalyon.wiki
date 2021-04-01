@@ -12,7 +12,7 @@ Pour chaque point et pour chaque date choisie, faire :
 ## Critères choisis
 Nous avons donc réalisé notre étude sur les critères suivants :
 - Période de l'année, calculs pour les équinoxes, les solstices, et à intervalles réguliers entre ces dates ;
-- Heure de la journée, calculs à 10h, 13h et 15h, permettant de visualiser l'ombre présente lorsque le soleil se trouve à l'est, au zénith puis à l'ouest ;
+- Heure de la journée, calculs à 10h, 13h et 16h, permettant de visualiser l'ombre présente lorsque le soleil se trouve à l'est, au zénith puis à l'ouest ;
 - Température, en ajoutant des coefficients arbitraires aux différentes dates de l'année, selon l'importance et la volonté d'avoir du soleil. En effet, qu'on soit en hiver ou en été, à 10h ou à 13h, l'impact du soleil est complètement différent. Ces coefficients sont expliqués dans la partie _Mise en place de la méthode_ .
 
 ## Étude en python
