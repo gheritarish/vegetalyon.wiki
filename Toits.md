@@ -35,7 +35,7 @@ On calcule donc ce **RER** en approximant que la surface des façades laterales 
 
 Ensuite, nous réutilisons la formule d'efficacité thermique ainsi que la valeur des coefficients de cette équation présentée par Barbara Tolino dans son mémoire, elle-même s'appuyant sur les travaux de *Martens et al. (2008)*. 
 
-[[images/rer.png]]
+[[images/ET_RER_H.png]]
 
 Nous avons alors créé **ET**, notre coefficient d'efficacité thermique. Plus il est élevé, plus l'installation d'un toit végétalisé permettrait de réduire les besoins énergétiques du bâtiment. 
 
@@ -55,7 +55,12 @@ _RICU=0.5*GRCF/0.9_
 
 L'indice de surface verte visible permet de savoir à quel point le toit - si il était végétalisé et donc vert - serait visible depuis d'autres bâtiments ou depuis l'espace public, ce qui permet de rendre la ville plus agréable par des facteurs psychologiques. 
 
-Pour cela, nous utilisons la fonction `SkyViewFactorOnTopOfRoof` implantée par Thomas Leduc dans le module `t4gpd`. Cette fonction permet, comme son nom l'indique de calculer un facteur de vue du ciel (**SVF**) depuis un toît. Plus exactement, il s'agit du rapport entre la surface de ciel visible (non obstruée par des bâtiments ou autre) depuis le toit et une demi sphere centrée sur ce toit. Ce qui nous intéresse est donc l'opposé de ce que le toît "voit", à savoir la surface de bâtiments qui "voit" le toit. On utilise donc comme indicateur de surface verte visible **SVV** : 
+Pour cela, nous utilisons la fonction `SkyViewFactorOnTopOfRoof` implantée par Thomas Leduc dans le module `t4gpd`. Cette fonction permet, comme son nom l'indique de calculer un facteur de vue du ciel (**SVF**) depuis un toît. Plus exactement, il s'agit du rapport entre la surface de ciel visible (non obstruée par des bâtiments ou autre) depuis le toit et une demi sphere centrée sur ce toit. 
+
+[[images/svf.jpg]]
+
+
+Ce qui nous intéresse est donc l'opposé de ce que le toît "voit", à savoir la surface de bâtiments qui "voit" le toit. On utilise donc comme indicateur de surface verte visible **SVV** : 
 
 _SVV = 1 - SVF_
 
