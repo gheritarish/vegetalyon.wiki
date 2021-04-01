@@ -2,7 +2,7 @@
 Afin de pouvoir prendre en compte différents types de végétalisation de la ville possibles, nous avons travaillé sur la possibilité d'installer des toits végétalisés dans la zone étudiée. Pour cela, nous nous sommes appuyés sur le travail de mémoire de Barbara Tolino dont un résumé se trouve plus loin dans ce wiki. Ainsi, notre objectif était d'implanter ce même calculs de 4 indicateurs mais totalement avec des GeoDataFrame en Python, sans utiliser QGIS. Ces indicateurs ont pour but l'aide à la décision, il ne s'agit pas de déterminer quel toit peut être végétalisé dans l'absolu mais plutôt de comparer les toîts sur la zone étudiée afin de déterminer quels sont les toîts à végétaliser en priorité. Chronologiquement, ce travail s'est déroulé en 3 phases : 
 
 1. Recherches sur le sujet des toits végétalisés 
-2. Etude du mémoire de Barbara Tolino (vous trouverez un résumé de nos notes sur ce mémoire dans la partie **Ressources** de ce wiki)
+2. Etude du [mémoire de Barbara Tolino](./Toits) (vous trouverez un résumé de nos notes sur ce mémoire dans la partie **Ressources** de ce wiki)
 3. Implémentation de ses 4 indicateurs en Python
 4. Création d'un indicateur global permettant de regrouper les 4 indicateurs précédents
 
