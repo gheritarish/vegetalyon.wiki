@@ -58,6 +58,7 @@ Nous expliquerons dans une première partie ces indicateurs, la méthode que nou
 * [Ressources](./Ressources)
   * [Mémoire de Barbara Tolino](./Mémoire-de-Barbara-TOLINO)
   * [Résumé des modèles économiques pour Canopée](./Résumé-des-modèles-économiques-pour-Canopée)
+* [Remerciements](./Remerciements)
 
 ## Contact
 
