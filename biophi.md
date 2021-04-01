@@ -16,6 +16,14 @@ BD topo:
 Donnée complémentaires:
 - Arbres d'alignement de la ville de Lyon : Points géoréférencés
 
+##Fonctionnement de l'algorythme
+Le fonctionnement de cet indicateur est le suivant
+-Définir nos points capteurs le long des axes de voirie
+-Calculer les aires d'isovist à 50 metres pour chaque capteur
+-Associer à chaque capteur le nombre d'arbres recensé dans la zone
+-En déduire un indicateur basé sur la médiane
+-Afficher la carte de l'aire considérée avec des points de couleur pertinents
+
 ## Étude en python
 En complément des biliothèques classiques telles que Geopandas, Shapely, Mathplotlib etc., nous avons utilisés la biliothèque Python T4gpd développée par Mr.Thomas Leduc, pour les deux fonctions que voici:
 
