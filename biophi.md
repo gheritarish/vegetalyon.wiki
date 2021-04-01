@@ -18,21 +18,23 @@ Donnée complémentaires:
 
 ## Fonctionnement de l'algorythme
 Le fonctionnement de cet indicateur est le suivant
-* Récupération des données nécessaires : Données des bâtiments, des arbres. Les calculs étant volumineux, se restreindre sur une petite zone pour un ordinateur classique.
+* Récupération des données nécessaires. Les calculs étant volumineux, se restreindre sur une petite zone pour un ordinateur classique.
 * Définir nos points capteurs le long des axes de voirie
 * Calculer les aires d'isovist à 50 metres pour chaque capteur
 * Associer à chaque capteur le nombre d'arbres recensé dans la zone
-* En déduire un indicateur basé sur la médiane
+* En déduire un indicateur basé sur la médiane: k = Nombre d'arbres / (Médiane * 2)
 * Afficher la carte de l'aire considérée avec des points de couleur pertinents
-* Une fois le calcul terminé, nous exportons le résultat dans un fichier shapefile, pour pouvoir l'ouvrir dans QGIS et classer selon le coefficient d'ombre.
+* Une fois le calcul terminé, nous exportons le résultat dans un fichier shapefile, pour pouvoir l'ouvrir dans QGIS
+
 
 ## Étude en python
-En complément des biliothèques classiques telles que Geopandas, Shapely, Mathplotlib etc., nous avons utilisés la biliothèque Python T4gpd développée par Mr.Thomas Leduc, pour les deux fonctions que voici:
+En complément des bibliothèques classiques telles que Geopandas, Shapely, Mathplotlib etc., nous avons utilisés la bibliothèque Python T4gpd développée par Mr.Thomas Leduc, pour les deux fonctions que voici:
 
 *Utilisation de `STDensifier`* : 
 Cette fonction permet de créer des capteur, ou point d'intérêt, le long d'une géométrie, ici la couche voirie. 
 
 *Utilisation de `STIsovistField2D`* : 
+ette fonction permet d'extraire autour d'un point, une aire correspondant à tous les points dans un certain rayon qui ne sont pas occultés par
 
 ## Mise en place de la méthode
 * Récupération des données nécessaires : Données des bâtiments, des arbres. Les calculs étant volumineux, se restreindre sur une petite zone pour un ordinateur classique.
