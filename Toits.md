@@ -72,9 +72,13 @@ On réalise immédiatement une reprojection de ce nouveau dataframe en WGS 84 ca
 
 ### Ensoleillement
 
-L'exposition au soleil du toît est un facteur primordial à prendre en compte pour végétaliser un toit. En effet, sans ensoleillement correct, les plantes sont incapables de pousser et ne peuvent apporter aucun des avantages modélisés par les indicateurs précédents. C'est pourquoi nous avons repris l'indicateur proposé par Barbara Tolino. 
+L'exposition au soleil du toît est un facteur primordial à prendre en compte pour végétaliser un toit. En effet, sans ensoleillement correct, les plantes sont incapables de pousser et ne peuvent apporter aucun des avantages modélisés par les indicateurs précédents. C'est pourquoi nous avons repris l'indicateur proposé par Barbara Tolino. Comme on peut le voir sur l'image suivante, l'ensoleillement peut beaucoup varier d'un toit à l'autre, même si ils sont voisins. 
 
-[[images/cadastresolaire.png]]
+
+<img src="https://github.com/gheritarish/vegetalyon/wiki/images/cadastresolaire.png" width="500">
+
+_Image tirée du cadastre solaire de la ville de Lyon pour une partie de notre zone_
+
 
 On commence par créer une liste de tous les instants auxquels on veut étudier l'ensoleillement de nos toits. On choisit une journée par mois pendant l'année, le 21 afin de pouvoir évaluer l'ensoleillement à son maximum et à son minimum. On choisit aussi de ne prendre en compte que certaines heures de la journée à savoir de 9h à 18h, à chaque fois l'instant sera considéré à l'heure pile. Ce sont des approximations qui pourraient être évidemment discutées mais nous avons pensé que l'ensoleillement une fois par heure de 9h à 18h considérait un bon échantillon pour déterminer si le toît était souvent exposé au soleil ou non, prendre des mesures plus tôt le matin et plus tard le soir n'étant que peu pertinent puisque ce ne sont pas là les heures les plus ensoleillées de toute manière. 
 
@@ -99,6 +103,7 @@ C'est pourquoi on attribue les valeurs suivantes aux coefficients :
 - B = 0,50 
 - C = 0,15
 
+On obtient alors un résultat dont nous discuterons dans la partie dédiée de ce wiki. 
 
 ## Discussion à propos de la méthode 
 
