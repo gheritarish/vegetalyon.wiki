@@ -2,7 +2,7 @@
 Cette page présente les résultats obtenus par l'algorithme sur la [proximité arborée](./Proximité-arborée). Nous allons ici présenter la carte de nos résultats avant de l'expliquer. Enfin, nous montrerons l'usage qui peut être fait d'une telle carte.
 
 ## Carte des résultats
-[[images/Heatmap.png]]
+[[images/Heatmap.jpg]]
 
 Cette carte a été créée sur un vide, dans l'objectif de faire ressortir nos résultats. Sur ce fond, nous avons ajouté une première couche, qui est celle des différents bâtiments du quartier, représentés en bleu. Nous avons ensuite affichés les arbres, provenant de la [donnée d'alignement des arbres de la métropole](https://data.grandlyon.com/jeux-de-donnees/arbres-alignement-metropole-lyon/donnees), représentés par des points verts.
 
