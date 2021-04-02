@@ -24,7 +24,7 @@ Le fonctionnement de cet indicateur est le suivant
 * Associer à chaque capteur le nombre d'arbres recensé dans la zone
 * En déduire un indicateur basé sur la médiane: k = ( Nombre d'arbres / m ) ^ p .
      
-     m est un facteur, basé originellement sur la médiane ou le maximum du nombre d'arbres pour un isoviste
+     m est un facteur, basé originellement sur la médiane ou le maximum du nombre d'arbres pour un isoviste, il change l'entervale des valeurs prises par le tvf, mais pas sont afficheage.
      p est le facteur de puissance, pris < 1 ,  qui permet un meilleur affichage dans le cas où les zones avec un nombre trop élevé d'arbres fausseraient les résultats, empêchant de différencier les zones sans aucun arbres des zones avec tout de même quelques  uns. 
 * Afficher la carte de l'aire considérée avec des points de couleur pertinents
 * Une fois le calcul terminé, nous exportons le résultat dans un fichier shapefile, pour pouvoir l'ouvrir dans QGIS
