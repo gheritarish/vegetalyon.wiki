@@ -71,6 +71,6 @@ Travail sur les toits végétalisés : lenaelle.le-roy@eleves.ec-nantes.fr
 
 Travail sur la proximité des arbres : baptiste.larrouy@eleves.ec-nantes.fr
 
-Travail sur les isovist de végétation : theotime.kuhn@eleves.ec-nantes.fr
+Travail sur les isovist de végétation : theotimekuhn@gmail.com
 
 Travail sur les ombres : tangi.renaud@gmail.com et baptiste.marlet@eleves.ec-nantes.fr
