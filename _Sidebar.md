@@ -3,7 +3,7 @@
   * [Données d'ombre](./Données-d'ombre)
   * [Toits végétalisés](./Toits)
   * [Vision arborée](./biophi)
-  * [Proximité aux arbres](./Proximité-aux-arbres)
+  * [Proximité arborée](./Proximité-aux-arbres)
 * [Résultats](./Résultats)
   * [Résultats sur les ombres](./Résultats-ombre)
   * [Résultats sur les toits végétalisés](./Résultats-Toits)
