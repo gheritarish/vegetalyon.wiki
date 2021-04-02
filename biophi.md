@@ -22,7 +22,8 @@ Le fonctionnement de cet indicateur est le suivant
 * Définir nos points capteurs le long des axes de voirie
 * Calculer les aires d'isovist à 50 metres pour chaque capteur
 * Associer à chaque capteur le nombre d'arbres recensé dans la zone
-* En déduire un indicateur basé sur la médiane: k = ( Nombre d'arbres / m ) ^ p
+* En déduire un indicateur basé sur la médiane: k = ( Nombre d'arbres / m ) ^ p .
+     
      m est un facteur, basé originellement sur la médiane ou le maximum du nombre d'arbres pour un isoviste
      p est le facteur de puissance, pris < 1 ,  qui permet un meilleur affichage dans le cas où les zones avec un nombre trop élevé d'arbres fausseraient les résultats, empêchant de différencier les zones sans aucun arbres des zones avec tout de même quelques  uns. 
 * Afficher la carte de l'aire considérée avec des points de couleur pertinents
