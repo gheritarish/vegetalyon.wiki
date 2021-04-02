@@ -22,8 +22,9 @@ Le fonctionnement de cet indicateur est le suivant
 * Définir nos points capteurs le long des axes de voirie
 * Calculer les aires d'isovist à 50 metres pour chaque capteur
 * Associer à chaque capteur le nombre d'arbres recensé dans la zone
-* En déduire un indicateur basé sur la médiane: k = Nombre d'arbres / (m * 2)
-     m est un facteur, basé originellement sur la médiane du nombre d'arbres visibles sur 
+* En déduire un indicateur basé sur la médiane: k = ( Nombre d'arbres / m ) ^ p
+     m est un facteur, basé originellement sur la médiane ou le maximum du nombre d'arbres pour un isoviste
+     p est le facteur de puissance, pris < 1 ,  qui permet un meilleur affichage dans le cas où les zones avec un nombre trop élevé d'arbres fausseraient les résultats, empêchant de différencier les zones sans aucun arbres des zones avec tout de même quelques  uns. 
 * Afficher la carte de l'aire considérée avec des points de couleur pertinents
 * Une fois le calcul terminé, nous exportons le résultat dans un fichier shapefile, pour pouvoir l'ouvrir dans QGIS
 
@@ -49,4 +50,5 @@ De plus, le comptage des arbres dans les polygones d'isovists ne tiennent pas en
 
 Dans le calcul de cette méthode je me suis arrêté au capteurs le long des voiries, afin de pouvoir avoir un temps de calcul abordable tout en ayant des résultats pertinents, une carte de tout l'espace serait possible, se rapprochant alors du "Tree Proximity Factor" développé par Baptiste Larrouy.
 
-De plus, j'ai au début exploré la piste de la skeletisation de l'espace grâce à la formule prévue à cet effet dans T4gpd, mais là encore la mise en place était bien plus lente pour des résultats d'une pertinence identique. 
+Enfin, les données présentes sont uniquement celle des arbres d'allignement et non celle des parcs, et des espaces privés, qui sont tout de même visibles depuis la rue.
+
