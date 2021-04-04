@@ -1,6 +1,10 @@
 ## Introduction
 L'objectif de cet indicateur est de prendre un compte la place des arbres dans la ville, en tant qu'habitant se déplaçant à pied ou d'autres mobilités douces. En effet, bien que la végétalisation ai beaucoup de qualités purement pratiques, elle est aussi mise en avant pour l'athmosphère que la proximité des arbres procure sur les citoyen, à un niveau plus sensible. Ainsi, en se basant sur les isovistes, c'est à dire les champs de visions depuis les parcours urbains, nous pouvons identifier les zone les moins vertes au sens le plus littéral du terme. 
 
+## Sources
+Les fonctions de T4GPD utilisées sont développées par Thomas Leduc, et disponibles ici: https://github.com/crenau/t4gpd
+Nous le remercions chaleureusement pour son travail, son cours et ses conseils.
+
 ## Critères choisis
 Afin de limiter l'étude à des temps de calculs abordable et sans les connaissance des outils mathématique de distance pondéré précis nous avons décidé de bâtir notre indicateur selon les critères suivants: 
 -le champ de vision pris en compte serait de 50m
