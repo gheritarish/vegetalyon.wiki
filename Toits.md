@@ -6,7 +6,11 @@ Afin de pouvoir prendre en compte différents types de végétalisation de la vi
 3. Implémentation de ses 4 indicateurs en Python
 4. Création d'un indicateur global permettant de regrouper les 4 indicateurs précédents
 
-Pour réaliser cette implémentation, nous nous sommes appuyés sur le module `t4gpd` développé par Thomas Leduc, un module dont l'objectif est de faciliter l'analyse spatiale en python, en complément de `GeoPandas`. Nous avons aussi utilisé les modules `Geopy` et `pysolar`. Le premier est utilisé afin de calculer des distances entre deux points situés à la surface de la terre et le deuxième afin de simuler les rayons du soleil qui atteignent un certain point sur Terre. 
+## Sources
+Pour réaliser cette implémentation, nous nous sommes appuyés sur le module `t4gpd`, un module dont l'objectif est de faciliter l'analyse spatiale en python, en complément de `GeoPandas`. Nous avons aussi utilisé les modules `Geopy` et `pysolar`. Le premier est utilisé afin de calculer des distances entre deux points situés à la surface de la terre et le deuxième afin de simuler les rayons du soleil qui atteignent un certain point sur Terre. 
+
+Les fonctions de T4GPD utilisées sont développées par Thomas Leduc, et disponibles ici: https://github.com/crenau/t4gpd
+Nous le remercions chaleureusement pour son travail, son cours et ses conseils.
 
 ## Critères choisis
 
