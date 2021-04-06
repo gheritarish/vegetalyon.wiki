@@ -10,6 +10,10 @@ Pour chaque maille, calculer le nombre d'arbres qui se trouve à proximité.
 Attribuer un score de proximité entre 0 et 1 à cette maille.
 ```
 
+## Sources
+Les fonctions de T4GPD utilisées sont développées par Thomas Leduc, et disponibles ici: https://github.com/crenau/t4gpd
+Nous le remercions chaleureusement pour son travail, son cours et ses conseils.
+
 ## Critères choisis
 Le critère principale de cette étude est **la proximité aux arbres**. Il y a ensuite à décider de deux paramètres importants : quelle est la distance maximale qu'on peut encore appeler "proximité" et à quelle point les ilots d'arbres regroupés influencent sur la concentration.
 Ces valeurs ont été choisi arbitrairement dans le code (la proximité est un rayon de 100m) et les paramètres sont visibles et peuvent être facilement modifier selon le besoin.
