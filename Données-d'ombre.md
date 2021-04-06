@@ -12,6 +12,10 @@ Pour chaque point et pour chaque date choisie, faire :
 > > Ajouter un score à ce point arbitrairement coefficienté selon la date et l'heure en question.
 ```
 
+## Sources
+Les fonctions de T4GPD utilisées sont développées par Thomas Leduc, et disponibles ici: https://github.com/crenau/t4gpd
+Nous le remercions chaleureusement pour son travail, son cours et ses conseils.
+
 ## Critères choisis
 Nous étude a alors été réalisée sur les critères suivants :
 - La période de l'année, calculs pour les équinoxes, les solstices, et à intervalles réguliers entre ces dates.
