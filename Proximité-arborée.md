@@ -11,7 +11,7 @@ Attribuer un score de proximité entre 0 et 1 à cette maille.
 ```
 
 ## Sources
-Les fonctions de T4GPD utilisées sont développées par Thomas Leduc, et disponibles ici: https://github.com/crenau/t4gpd
+Les fonctions de T4GPD utilisées sont développées par Thomas Leduc, et disponibles ici: https://github.com/crenau/t4gpd .
 Nous le remercions chaleureusement pour son travail, son cours et ses conseils.
 
 ## Critères choisis
